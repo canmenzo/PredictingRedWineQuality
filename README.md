@@ -1,6 +1,6 @@
 # 🍷 Predicting Red Wine Quality
 
-[![license](https://img.shields.io/github/license/canmenzo/PredictingRedWineQuality)](LICENSE) ![coursework](https://img.shields.io/badge/coursework-archived-lightgrey) ![tools](https://img.shields.io/badge/tools-Weka%20%7C%20Orange3-orange)
+![coursework](https://img.shields.io/badge/coursework-archived-lightgrey) ![tools](https://img.shields.io/badge/tools-Weka%20%7C%20Orange3-orange)
 
 Archived coursework: the group term project for LIS4761 Data Mining and Analytics (Fall 2021). We looked at which physicochemical properties drive red wine quality and classified 1,599 Vinho Verde red wines into quality categories. There is no code here, only the dataset, the Orange3 workflow, weekly reports and the presentations.
 
@@ -24,6 +24,3 @@ Archived coursework: the group term project for LIS4761 Data Mining and Analytic
 ### 🙌 Credits
 - Group 4: Tyler S. Perry, Fabio Nasseh, Mehmet Ozmen
 - Dataset: P. Cortez, A. Cerdeira, F. Almeida, T. Matos and J. Reis, "Modeling wine preferences by data mining from physicochemical properties", Decision Support Systems 47(4), 2009 ([Kaggle](https://www.kaggle.com/uciml/red-wine-quality))
-
-### 📄 License
-MIT
